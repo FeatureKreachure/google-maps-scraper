@@ -3,6 +3,10 @@ __pycache__/
 *.pyc
 *.pyo
 
+# Experiments
+bigbraintf.py
+ugh.py
+
 # Scraper output
 runs/
 outputs/
