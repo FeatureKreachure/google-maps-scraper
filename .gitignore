@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Scraper output
+runs/
+outputs/
+old runs/
+Podding Runs/
+restoration/
+visited/
+visited_restoration/
+data.html
+
+# OS
+.DS_Store
+Thumbs.db
